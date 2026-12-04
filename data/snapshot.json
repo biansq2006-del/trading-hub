@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 14:52:52",
+  "generated_at": "2026-12-04 15:07:47",
   "stock_count": 808,
   "regime": {
     "state": "混合偏防守",
@@ -8,40 +8,31 @@
     "secondary": "质量左侧观察",
     "exposure": "20% - 35%",
     "note": "中期扩散偏弱，左侧只观察止跌，右侧等待市场宽度改善。",
-    "breadth_1m": 0.40965346534653463,
-    "breadth_3m": 0.25123762376237624,
-    "median_1m": -0.017914830912121926,
-    "median_3m": -0.11408816468692509,
-    "median_vol": 0.3836952014906558
+    "breadth_1m": 0.32673267326732675,
+    "breadth_3m": 0.24504950495049505,
+    "median_1m": -0.038443379621196816,
+    "median_3m": -0.11108518691346506,
+    "median_vol": 0.3712129612727242
   },
   "strategy_counts": {
-    "quality_v2": 52,
-    "main_wave_v2": 0,
-    "left_reversal_v2": 62,
-    "quality_main_wave_v2": 0,
+    "quality_v2": 56,
+    "main_wave_v2": 1,
+    "left_reversal_v2": 102,
+    "quality_main_wave_v2": 1,
     "quality_left_v2": 0,
     "hybrid_v2": 20,
-    "legacy_bottom": 12,
-    "legacy_xma": 195,
-    "legacy_main_wave": 1
+    "legacy_bottom": 20,
+    "legacy_xma": 162,
+    "legacy_main_wave": 2
   },
   "legacy_accounts": {
     "right": {
       "initial": 1000000.0,
-      "cash": 1319.2175199997837,
-      "pnl": -427588.78,
-      "return": -0.4276,
-      "equity": 572411.22,
+      "cash": 28783.927519999765,
+      "pnl": -435134.07,
+      "return": -0.4351,
+      "equity": 564865.9299999999,
       "holdings": [
-        {
-          "code": "600600",
-          "name": "青岛啤酒",
-          "shares": 3200,
-          "buy_price": 55.42,
-          "buy_date": "2026-11-25",
-          "cost": 177390.11,
-          "defense": null
-        },
         {
           "code": "688981",
           "name": "中芯国际",
@@ -68,10 +59,40 @@
           "buy_date": "2026-12-02",
           "cost": 8795.09,
           "defense": null
+        },
+        {
+          "code": "688169",
+          "name": "石头科技",
+          "shares": 1000,
+          "buy_price": 149.29,
+          "buy_date": "2026-12-03",
+          "cost": 149328.82,
+          "defense": null
         }
       ],
       "holding_count": 4,
       "transactions": [
+        {
+          "time": "2026-12-03 15:00:00",
+          "action": "BUY",
+          "code": "688169",
+          "name": "石头科技",
+          "price": 149.29,
+          "shares": 1000,
+          "fees": 38.82,
+          "reason": "主升浪捕捉 (斜率:26.2°)"
+        },
+        {
+          "time": "2026-12-03 15:00:00",
+          "action": "SELL",
+          "code": "600600",
+          "name": "青岛啤酒",
+          "price": 55.29,
+          "shares": 3200,
+          "fees": 134.47,
+          "pnl": -596.5799999999872,
+          "reason": "持仓超时 (8天)"
+        },
         {
           "time": "2026-12-02 15:00:00",
           "action": "BUY",
@@ -176,39 +197,17 @@
           "fees": 135.14,
           "pnl": -7980.400000000023,
           "reason": "硬止损 (-4.2%)"
-        },
-        {
-          "time": "2026-11-24 15:00:00",
-          "action": "SELL",
-          "code": "601717",
-          "name": "中创智领",
-          "price": 15.58,
-          "shares": 100,
-          "fees": 5.79,
-          "pnl": -27.809999999999945,
-          "reason": "持仓超时 (8天)"
-        },
-        {
-          "time": "2026-11-24 15:00:00",
-          "action": "SELL",
-          "code": "000400",
-          "name": "许继电气",
-          "price": 26.22,
-          "shares": 100,
-          "fees": 6.34,
-          "pnl": -8.370000000000346,
-          "reason": "持仓超时 (8天)"
         }
       ],
-      "transaction_count": 484,
-      "updated_at": "2026-12-02 19:58:19"
+      "transaction_count": 486,
+      "updated_at": "2026-12-03 22:33:08"
     },
     "left": {
       "initial": 1000000.0,
       "cash": 0.3756300002888793,
-      "pnl": -141037.62,
-      "return": -0.141,
-      "equity": 858962.38,
+      "pnl": -134646.62,
+      "return": -0.1346,
+      "equity": 865353.38,
       "holdings": [
         {
           "code": "688180",
@@ -555,7 +554,7 @@
         }
       ],
       "transaction_count": 110,
-      "updated_at": "2026-12-02 19:58:19"
+      "updated_at": "2026-12-03 22:33:08"
     }
   }
 }
