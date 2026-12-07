@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-04 15:07:47",
+  "generated_at": "2026-12-07 15:09:31",
   "stock_count": 808,
   "regime": {
-    "state": "混合偏防守",
-    "code": "mixed-defensive",
+    "state": "防守",
+    "code": "defensive",
     "primary": "质量选股",
-    "secondary": "质量左侧观察",
-    "exposure": "20% - 35%",
-    "note": "中期扩散偏弱，左侧只观察止跌，右侧等待市场宽度改善。",
-    "breadth_1m": 0.32673267326732675,
-    "breadth_3m": 0.24504950495049505,
-    "median_1m": -0.038443379621196816,
-    "median_3m": -0.11108518691346506,
-    "median_vol": 0.3712129612727242
+    "secondary": "现金管理",
+    "exposure": "10% - 25%",
+    "note": "短期下跌扩散明显，不把下跌加速误判为左侧机会。",
+    "breadth_1m": 0.2537128712871287,
+    "breadth_3m": 0.23143564356435645,
+    "median_1m": -0.06451747261443624,
+    "median_3m": -0.12455516014234874,
+    "median_vol": 0.36847150108559956
   },
   "strategy_counts": {
-    "quality_v2": 56,
+    "quality_v2": 60,
     "main_wave_v2": 1,
-    "left_reversal_v2": 102,
-    "quality_main_wave_v2": 1,
+    "left_reversal_v2": 9,
+    "quality_main_wave_v2": 0,
     "quality_left_v2": 0,
     "hybrid_v2": 20,
-    "legacy_bottom": 20,
-    "legacy_xma": 162,
-    "legacy_main_wave": 2
+    "legacy_bottom": 60,
+    "legacy_xma": 336,
+    "legacy_main_wave": 3
   },
   "legacy_accounts": {
     "right": {
       "initial": 1000000.0,
-      "cash": 28783.927519999765,
-      "pnl": -435134.07,
-      "return": -0.4351,
-      "equity": 564865.9299999999,
+      "cash": 558.3275199997515,
+      "pnl": -441215.67,
+      "return": -0.4412,
+      "equity": 558784.3300000001,
       "holdings": [
         {
           "code": "688981",
@@ -43,24 +43,6 @@
           "defense": null
         },
         {
-          "code": "002739",
-          "name": "儒意电影",
-          "shares": 19200,
-          "buy_price": 10.39,
-          "buy_date": "2026-11-27",
-          "cost": 199539.87,
-          "defense": null
-        },
-        {
-          "code": "300017",
-          "name": "网宿科技",
-          "shares": 500,
-          "buy_price": 17.58,
-          "buy_date": "2026-12-02",
-          "cost": 8795.09,
-          "defense": null
-        },
-        {
           "code": "688169",
           "name": "石头科技",
           "shares": 1000,
@@ -68,10 +50,70 @@
           "buy_date": "2026-12-03",
           "cost": 149328.82,
           "defense": null
+        },
+        {
+          "code": "688629",
+          "name": "华丰科技",
+          "shares": 1200,
+          "buy_price": 147.2,
+          "buy_date": "2026-12-04",
+          "cost": 176685.93,
+          "defense": null
+        },
+        {
+          "code": "002261",
+          "name": "拓维信息",
+          "shares": 1600,
+          "buy_price": 32.36,
+          "buy_date": "2026-12-04",
+          "cost": 51789.46,
+          "defense": null
         }
       ],
       "holding_count": 4,
       "transactions": [
+        {
+          "time": "2026-12-04 15:00:00",
+          "action": "BUY",
+          "code": "002261",
+          "name": "拓维信息",
+          "price": 32.36,
+          "shares": 1600,
+          "fees": 13.46,
+          "reason": "主升浪捕捉 (斜率:66.5°)"
+        },
+        {
+          "time": "2026-12-04 15:00:00",
+          "action": "BUY",
+          "code": "688629",
+          "name": "华丰科技",
+          "price": 147.2,
+          "shares": 1200,
+          "fees": 45.93,
+          "reason": "主升浪捕捉 (斜率:76.0°)"
+        },
+        {
+          "time": "2026-12-04 15:00:00",
+          "action": "SELL",
+          "code": "300017",
+          "name": "网宿科技",
+          "price": 16.81,
+          "shares": 500,
+          "fees": 9.29,
+          "pnl": -399.380000000001,
+          "reason": "硬止损 (-4.4%)"
+        },
+        {
+          "time": "2026-12-04 15:00:00",
+          "action": "SELL",
+          "code": "002739",
+          "name": "儒意电影",
+          "price": 10.0,
+          "shares": 19200,
+          "fees": 145.92,
+          "pnl": -7685.790000000008,
+          "reason": "技术形态恶化 (S点)"
+        },
         {
           "time": "2026-12-03 15:00:00",
           "action": "BUY",
@@ -154,60 +196,17 @@
           "fees": 10.06,
           "pnl": -295.15999999999985,
           "reason": "技术形态恶化 (S点)"
-        },
-        {
-          "time": "2026-11-27 15:00:00",
-          "action": "SELL",
-          "code": "601398",
-          "name": "工商银行",
-          "price": 9.1,
-          "shares": 21200,
-          "fees": 146.62,
-          "pnl": -6558.429999999993,
-          "reason": "技术形态恶化 (S点)"
-        },
-        {
-          "time": "2026-11-26 15:00:00",
-          "action": "SELL",
-          "code": "600066",
-          "name": "宇通客车",
-          "price": 31.77,
-          "shares": 6000,
-          "fees": 144.87,
-          "pnl": -6436.049999999988,
-          "reason": "技术形态恶化 (S点)"
-        },
-        {
-          "time": "2026-11-25 15:00:00",
-          "action": "BUY",
-          "code": "600600",
-          "name": "青岛啤酒",
-          "price": 55.42,
-          "shares": 3200,
-          "fees": 46.11,
-          "reason": "主升浪捕捉 (斜率:29.0°)"
-        },
-        {
-          "time": "2026-11-24 15:00:00",
-          "action": "SELL",
-          "code": "603816",
-          "name": "顾家家居",
-          "price": 25.77,
-          "shares": 6900,
-          "fees": 135.14,
-          "pnl": -7980.400000000023,
-          "reason": "硬止损 (-4.2%)"
         }
       ],
-      "transaction_count": 486,
-      "updated_at": "2026-12-03 22:33:08"
+      "transaction_count": 490,
+      "updated_at": "2026-12-04 18:59:56"
     },
     "left": {
       "initial": 1000000.0,
-      "cash": 0.3756300002888793,
-      "pnl": -134646.62,
-      "return": -0.1346,
-      "equity": 865353.38,
+      "cash": 175.28563000028888,
+      "pnl": -156453.71,
+      "return": -0.1565,
+      "equity": 843546.29,
       "holdings": [
         {
           "code": "688180",
@@ -408,15 +407,6 @@
           "defense": 5.07
         },
         {
-          "code": "000785",
-          "name": "居然智家",
-          "shares": 100,
-          "buy_price": 1.88,
-          "buy_date": "2026-11-23",
-          "cost": 193.0,
-          "defense": 1.82
-        },
-        {
           "code": "600208",
           "name": "衢州发展",
           "shares": 100,
@@ -426,8 +416,19 @@
           "defense": 2.15
         }
       ],
-      "holding_count": 24,
+      "holding_count": 23,
       "transactions": [
+        {
+          "time": "2026-12-04 15:00:00",
+          "action": "SELL",
+          "code": "000785",
+          "name": "居然智家",
+          "price": 1.8,
+          "shares": 100,
+          "fees": 5.09,
+          "pnl": -18.090000000000003,
+          "reason": "破位止损 (跌破抄底价 ¥1.82)"
+        },
         {
           "time": "2026-11-27 15:00:00",
           "action": "BUY",
@@ -541,20 +542,10 @@
           "shares": 100,
           "fees": 5.01,
           "reason": "B_伏击 (乖离率:-12.9%)"
-        },
-        {
-          "time": "2026-09-28 15:00:00",
-          "action": "BUY",
-          "code": "000582",
-          "name": "北部湾港",
-          "price": 9.15,
-          "shares": 7700,
-          "fees": 18.32,
-          "reason": "B_伏击 (乖离率:-14.6%)"
         }
       ],
-      "transaction_count": 110,
-      "updated_at": "2026-12-03 22:33:08"
+      "transaction_count": 111,
+      "updated_at": "2026-12-04 18:59:56"
     }
   }
 }
