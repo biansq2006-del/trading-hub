@@ -1,47 +1,38 @@
 {
-  "generated_at": "2026-12-09 14:41:30",
+  "generated_at": "2026-12-10 16:16:49",
   "stock_count": 808,
   "regime": {
-    "state": "防守",
-    "code": "defensive",
+    "state": "混合偏防守",
+    "code": "mixed-defensive",
     "primary": "质量选股",
-    "secondary": "现金管理",
-    "exposure": "10% - 25%",
-    "note": "短期下跌扩散明显，不把下跌加速误判为左侧机会。",
-    "breadth_1m": 0.2537128712871287,
-    "breadth_3m": 0.23143564356435645,
-    "median_1m": -0.06451747261443624,
-    "median_3m": -0.12455516014234874,
-    "median_vol": 0.36847150108559956
+    "secondary": "质量左侧观察",
+    "exposure": "20% - 35%",
+    "note": "中期扩散偏弱，左侧只观察止跌，右侧等待市场宽度改善。",
+    "breadth_1m": 0.3217821782178218,
+    "breadth_3m": 0.275990099009901,
+    "median_1m": -0.037862169961133785,
+    "median_3m": -0.10032629154113755,
+    "median_vol": 0.3818714302155406
   },
   "strategy_counts": {
-    "quality_v2": 60,
-    "main_wave_v2": 1,
-    "left_reversal_v2": 9,
-    "quality_main_wave_v2": 0,
-    "quality_left_v2": 0,
+    "quality_v2": 62,
+    "main_wave_v2": 2,
+    "left_reversal_v2": 51,
+    "quality_main_wave_v2": 1,
+    "quality_left_v2": 1,
     "hybrid_v2": 20,
-    "legacy_bottom": 60,
-    "legacy_xma": 336,
+    "legacy_bottom": 74,
+    "legacy_xma": 230,
     "legacy_main_wave": 3
   },
   "legacy_accounts": {
     "right": {
       "initial": 1000000.0,
-      "cash": 558.3275199997515,
-      "pnl": -441215.67,
-      "return": -0.4412,
-      "equity": 558784.3300000001,
+      "cash": 484.5175199997798,
+      "pnl": -456089.48,
+      "return": -0.4561,
+      "equity": 543910.52,
       "holdings": [
-        {
-          "code": "688981",
-          "name": "中芯国际",
-          "shares": 1400,
-          "buy_price": 134.42,
-          "buy_date": "2026-11-27",
-          "cost": 188236.93,
-          "defense": null
-        },
         {
           "code": "688169",
           "name": "石头科技",
@@ -52,15 +43,6 @@
           "defense": null
         },
         {
-          "code": "688629",
-          "name": "华丰科技",
-          "shares": 1200,
-          "buy_price": 147.2,
-          "buy_date": "2026-12-04",
-          "cost": 176685.93,
-          "defense": null
-        },
-        {
           "code": "002261",
           "name": "拓维信息",
           "shares": 1600,
@@ -68,10 +50,129 @@
           "buy_date": "2026-12-04",
           "cost": 51789.46,
           "defense": null
+        },
+        {
+          "code": "002032",
+          "name": "苏泊尔",
+          "shares": 2800,
+          "buy_price": 53.85,
+          "buy_date": "2026-12-07",
+          "cost": 150819.2,
+          "defense": null
+        },
+        {
+          "code": "603233",
+          "name": "大参林",
+          "shares": 100,
+          "buy_price": 22.81,
+          "buy_date": "2026-12-07",
+          "cost": 2286.02,
+          "defense": null
+        },
+        {
+          "code": "603486",
+          "name": "科沃斯",
+          "shares": 3300,
+          "buy_price": 54.8,
+          "buy_date": "2026-12-08",
+          "cost": 180887.02,
+          "defense": null
+        },
+        {
+          "code": "600570",
+          "name": "恒生电子",
+          "shares": 100,
+          "buy_price": 23.49,
+          "buy_date": "2026-12-08",
+          "cost": 2354.02,
+          "defense": null
         }
       ],
-      "holding_count": 4,
+      "holding_count": 6,
       "transactions": [
+        {
+          "time": "2026-12-08 15:00:00",
+          "action": "BUY",
+          "code": "600570",
+          "name": "恒生电子",
+          "price": 23.49,
+          "shares": 100,
+          "fees": 5.02,
+          "reason": "主升浪捕捉 (斜率:29.0°)"
+        },
+        {
+          "time": "2026-12-08 15:00:00",
+          "action": "BUY",
+          "code": "603486",
+          "name": "科沃斯",
+          "price": 54.8,
+          "shares": 3300,
+          "fees": 47.02,
+          "reason": "主升浪捕捉 (斜率:33.7°)"
+        },
+        {
+          "time": "2026-12-08 15:00:00",
+          "action": "SELL",
+          "code": "600809",
+          "name": "山西汾酒",
+          "price": 152.34,
+          "shares": 1200,
+          "fees": 138.93,
+          "pnl": -9176.799999999988,
+          "reason": "硬止损 (-4.7%)"
+        },
+        {
+          "time": "2026-12-07 15:00:00",
+          "action": "BUY",
+          "code": "603233",
+          "name": "大参林",
+          "price": 22.81,
+          "shares": 100,
+          "fees": 5.02,
+          "reason": "主升浪捕捉 (斜率:28.6°)"
+        },
+        {
+          "time": "2026-12-07 15:00:00",
+          "action": "BUY",
+          "code": "002032",
+          "name": "苏泊尔",
+          "price": 53.85,
+          "shares": 2800,
+          "fees": 39.2,
+          "reason": "主升浪捕捉 (斜率:44.0°)"
+        },
+        {
+          "time": "2026-12-07 15:00:00",
+          "action": "BUY",
+          "code": "600809",
+          "name": "山西汾酒",
+          "price": 159.83,
+          "shares": 1200,
+          "fees": 49.87,
+          "reason": "主升浪捕捉 (斜率:47.9°)"
+        },
+        {
+          "time": "2026-12-07 15:00:00",
+          "action": "SELL",
+          "code": "688629",
+          "name": "华丰科技",
+          "price": 139.6,
+          "shares": 1200,
+          "fees": 127.32,
+          "pnl": -9293.25,
+          "reason": "硬止损 (-5.2%)"
+        },
+        {
+          "time": "2026-12-07 15:00:00",
+          "action": "SELL",
+          "code": "688981",
+          "name": "中芯国际",
+          "price": 127.28,
+          "shares": 1400,
+          "fees": 135.43,
+          "pnl": -10180.359999999986,
+          "reason": "硬止损 (-5.3%)"
+        },
         {
           "time": "2026-12-04 15:00:00",
           "action": "BUY",
@@ -113,100 +214,17 @@
           "fees": 145.92,
           "pnl": -7685.790000000008,
           "reason": "技术形态恶化 (S点)"
-        },
-        {
-          "time": "2026-12-03 15:00:00",
-          "action": "BUY",
-          "code": "688169",
-          "name": "石头科技",
-          "price": 149.29,
-          "shares": 1000,
-          "fees": 38.82,
-          "reason": "主升浪捕捉 (斜率:26.2°)"
-        },
-        {
-          "time": "2026-12-03 15:00:00",
-          "action": "SELL",
-          "code": "600600",
-          "name": "青岛啤酒",
-          "price": 55.29,
-          "shares": 3200,
-          "fees": 134.47,
-          "pnl": -596.5799999999872,
-          "reason": "持仓超时 (8天)"
-        },
-        {
-          "time": "2026-12-02 15:00:00",
-          "action": "BUY",
-          "code": "300017",
-          "name": "网宿科技",
-          "price": 17.58,
-          "shares": 500,
-          "fees": 5.09,
-          "reason": "主升浪捕捉 (斜率:38.2°)"
-        },
-        {
-          "time": "2026-12-01 15:00:00",
-          "action": "SELL",
-          "code": "600885",
-          "name": "宏发股份",
-          "price": 34.72,
-          "shares": 200,
-          "fees": 8.54,
-          "pnl": -173.60999999999967,
-          "reason": "技术形态恶化 (S点)"
-        },
-        {
-          "time": "2026-11-27 15:00:00",
-          "action": "BUY",
-          "code": "600885",
-          "name": "宏发股份",
-          "price": 35.52,
-          "shares": 200,
-          "fees": 5.07,
-          "reason": "主升浪捕捉 (斜率:32.7°)"
-        },
-        {
-          "time": "2026-11-27 15:00:00",
-          "action": "BUY",
-          "code": "002739",
-          "name": "儒意电影",
-          "price": 10.39,
-          "shares": 19200,
-          "fees": 51.87,
-          "reason": "主升浪捕捉 (斜率:48.5°)"
-        },
-        {
-          "time": "2026-11-27 15:00:00",
-          "action": "BUY",
-          "code": "688981",
-          "name": "中芯国际",
-          "price": 134.42,
-          "shares": 1400,
-          "fees": 48.93,
-          "reason": "主升浪捕捉 (斜率:59.1°)"
-        },
-        {
-          "time": "2026-11-27 15:00:00",
-          "action": "SELL",
-          "code": "601939",
-          "name": "建设银行",
-          "price": 12.41,
-          "shares": 800,
-          "fees": 10.06,
-          "pnl": -295.15999999999985,
-          "reason": "技术形态恶化 (S点)"
         }
       ],
-      "transaction_count": 490,
-      "updated_at": "2026-12-04 18:59:56"
+      "transaction_count": 498,
+      "updated_at": "2026-12-09 23:57:45"
     },
     "left": {
       "initial": 1000000.0,
       "cash": 175.28563000028888,
-      "pnl": -156453.71,
-      "return": -0.1565,
-      "equity": 843546.29,
+      "pnl": -147840.71,
+      "return": -0.1478,
+      "equity": 852159.29,
       "holdings": [
         {
           "code": "688180",
@@ -545,7 +563,7 @@
         }
       ],
       "transaction_count": 111,
-      "updated_at": "2026-12-04 18:59:56"
+      "updated_at": "2026-12-09 23:57:45"
     }
   }
 }
