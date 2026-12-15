@@ -1,56 +1,38 @@
 {
-  "generated_at": "2026-12-14 14:41:01",
+  "generated_at": "2026-12-15 14:45:21",
   "stock_count": 808,
   "regime": {
-    "state": "混合偏防守",
-    "code": "mixed-defensive",
-    "primary": "质量选股",
-    "secondary": "质量左侧观察",
-    "exposure": "20% - 35%",
-    "note": "中期扩散偏弱，左侧只观察止跌，右侧等待市场宽度改善。",
-    "breadth_1m": 0.40470297029702973,
-    "breadth_3m": 0.2896039603960396,
-    "median_1m": -0.018064866588172357,
-    "median_3m": -0.09733496197394848,
-    "median_vol": 0.38628344122188785
+    "state": "混合",
+    "code": "mixed",
+    "primary": "混合策略",
+    "secondary": "质量选股",
+    "exposure": "35% - 50%",
+    "note": "方向不集中，质量过滤和仓位约束比单一方向更重要。",
+    "breadth_1m": 0.4752475247524752,
+    "breadth_3m": 0.2995049504950495,
+    "median_1m": -0.00446948335509717,
+    "median_3m": -0.09647194391163921,
+    "median_vol": 0.3892923882180632
   },
   "strategy_counts": {
-    "quality_v2": 59,
-    "main_wave_v2": 2,
-    "left_reversal_v2": 58,
-    "quality_main_wave_v2": 1,
+    "quality_v2": 55,
+    "main_wave_v2": 6,
+    "left_reversal_v2": 75,
+    "quality_main_wave_v2": 3,
     "quality_left_v2": 2,
     "hybrid_v2": 20,
-    "legacy_bottom": 74,
-    "legacy_xma": 228,
-    "legacy_main_wave": 3
+    "legacy_bottom": 35,
+    "legacy_xma": 163,
+    "legacy_main_wave": 7
   },
   "legacy_accounts": {
     "right": {
       "initial": 1000000.0,
-      "cash": 484.5175199997798,
-      "pnl": -456089.48,
-      "return": -0.4561,
-      "equity": 543910.52,
+      "cash": 37.36751999979174,
+      "pnl": -420763.63,
+      "return": -0.4208,
+      "equity": 579236.37,
       "holdings": [
-        {
-          "code": "688169",
-          "name": "石头科技",
-          "shares": 1000,
-          "buy_price": 149.29,
-          "buy_date": "2026-12-03",
-          "cost": 149328.82,
-          "defense": null
-        },
-        {
-          "code": "002261",
-          "name": "拓维信息",
-          "shares": 1600,
-          "buy_price": 32.36,
-          "buy_date": "2026-12-04",
-          "cost": 51789.46,
-          "defense": null
-        },
         {
           "code": "002032",
           "name": "苏泊尔",
@@ -86,10 +68,127 @@
           "buy_date": "2026-12-08",
           "cost": 2354.02,
           "defense": null
+        },
+        {
+          "code": "301606",
+          "name": "绿联科技",
+          "shares": 2400,
+          "buy_price": 68.74,
+          "buy_date": "2026-12-11",
+          "cost": 165018.89,
+          "defense": null
+        },
+        {
+          "code": "002984",
+          "name": "森麒麟",
+          "shares": 400,
+          "buy_price": 14.25,
+          "buy_date": "2026-12-11",
+          "cost": 5705.06,
+          "defense": null
+        },
+        {
+          "code": "688172",
+          "name": "燕东微",
+          "shares": 800,
+          "buy_price": 49.22,
+          "buy_date": "2026-12-14",
+          "cost": 39386.24,
+          "defense": null
+        },
+        {
+          "code": "001221",
+          "name": "悍高集团",
+          "shares": 100,
+          "buy_price": 44.19,
+          "buy_date": "2026-12-14",
+          "cost": 4424.04,
+          "defense": null
+        },
+        {
+          "code": "600398",
+          "name": "海澜之家",
+          "shares": 200,
+          "buy_price": 7.12,
+          "buy_date": "2026-12-14",
+          "cost": 1429.01,
+          "defense": null
         }
       ],
-      "holding_count": 6,
+      "holding_count": 9,
       "transactions": [
+        {
+          "time": "2026-12-14 15:00:00",
+          "action": "BUY",
+          "code": "600398",
+          "name": "海澜之家",
+          "price": 7.12,
+          "shares": 200,
+          "fees": 5.01,
+          "reason": "主升浪捕捉 (斜率:33.7°)"
+        },
+        {
+          "time": "2026-12-14 15:00:00",
+          "action": "BUY",
+          "code": "001221",
+          "name": "悍高集团",
+          "price": 44.19,
+          "shares": 100,
+          "fees": 5.04,
+          "reason": "主升浪捕捉 (斜率:57.5°)"
+        },
+        {
+          "time": "2026-12-14 15:00:00",
+          "action": "BUY",
+          "code": "688172",
+          "name": "燕东微",
+          "price": 49.22,
+          "shares": 800,
+          "fees": 10.24,
+          "reason": "主升浪捕捉 (斜率:65.3°)"
+        },
+        {
+          "time": "2026-12-14 15:00:00",
+          "action": "SELL",
+          "code": "002261",
+          "name": "拓维信息",
+          "price": 27.8,
+          "shares": 1600,
+          "fees": 33.8,
+          "pnl": -7343.260000000002,
+          "reason": "硬止损 (-14.1%)"
+        },
+        {
+          "time": "2026-12-11 15:00:00",
+          "action": "BUY",
+          "code": "002984",
+          "name": "森麒麟",
+          "price": 14.25,
+          "shares": 400,
+          "fees": 5.06,
+          "reason": "主升浪捕捉 (斜率:39.6°)"
+        },
+        {
+          "time": "2026-12-11 15:00:00",
+          "action": "BUY",
+          "code": "301606",
+          "name": "绿联科技",
+          "price": 68.74,
+          "shares": 2400,
+          "fees": 42.89,
+          "reason": "主升浪捕捉 (斜率:47.1°)"
+        },
+        {
+          "time": "2026-12-11 15:00:00",
+          "action": "SELL",
+          "code": "688169",
+          "name": "石头科技",
+          "price": 171.2,
+          "shares": 1000,
+          "fees": 130.11,
+          "pnl": 21741.070000000007,
+          "reason": "硬止盈 (+14.7%)"
+        },
         {
           "time": "2026-12-08 15:00:00",
           "action": "BUY",
@@ -140,91 +239,17 @@
           "shares": 2800,
           "fees": 39.2,
           "reason": "主升浪捕捉 (斜率:44.0°)"
-        },
-        {
-          "time": "2026-12-07 15:00:00",
-          "action": "BUY",
-          "code": "600809",
-          "name": "山西汾酒",
-          "price": 159.83,
-          "shares": 1200,
-          "fees": 49.87,
-          "reason": "主升浪捕捉 (斜率:47.9°)"
-        },
-        {
-          "time": "2026-12-07 15:00:00",
-          "action": "SELL",
-          "code": "688629",
-          "name": "华丰科技",
-          "price": 139.6,
-          "shares": 1200,
-          "fees": 127.32,
-          "pnl": -9293.25,
-          "reason": "硬止损 (-5.2%)"
-        },
-        {
-          "time": "2026-12-07 15:00:00",
-          "action": "SELL",
-          "code": "688981",
-          "name": "中芯国际",
-          "price": 127.28,
-          "shares": 1400,
-          "fees": 135.43,
-          "pnl": -10180.359999999986,
-          "reason": "硬止损 (-5.3%)"
-        },
-        {
-          "time": "2026-12-04 15:00:00",
-          "action": "BUY",
-          "code": "002261",
-          "name": "拓维信息",
-          "price": 32.36,
-          "shares": 1600,
-          "fees": 13.46,
-          "reason": "主升浪捕捉 (斜率:66.5°)"
-        },
-        {
-          "time": "2026-12-04 15:00:00",
-          "action": "BUY",
-          "code": "688629",
-          "name": "华丰科技",
-          "price": 147.2,
-          "shares": 1200,
-          "fees": 45.93,
-          "reason": "主升浪捕捉 (斜率:76.0°)"
-        },
-        {
-          "time": "2026-12-04 15:00:00",
-          "action": "SELL",
-          "code": "300017",
-          "name": "网宿科技",
-          "price": 16.81,
-          "shares": 500,
-          "fees": 9.29,
-          "pnl": -399.380000000001,
-          "reason": "硬止损 (-4.4%)"
-        },
-        {
-          "time": "2026-12-04 15:00:00",
-          "action": "SELL",
-          "code": "002739",
-          "name": "儒意电影",
-          "price": 10.0,
-          "shares": 19200,
-          "fees": 145.92,
-          "pnl": -7685.790000000008,
-          "reason": "技术形态恶化 (S点)"
         }
       ],
-      "transaction_count": 498,
-      "updated_at": "2026-12-09 23:57:45"
+      "transaction_count": 505,
+      "updated_at": "2026-12-14 20:42:15"
     },
     "left": {
       "initial": 1000000.0,
       "cash": 175.28563000028888,
-      "pnl": -147840.71,
-      "return": -0.1478,
-      "equity": 852159.29,
+      "pnl": -141602.71,
+      "return": -0.1416,
+      "equity": 858397.29,
       "holdings": [
         {
           "code": "688180",
@@ -563,7 +588,7 @@
         }
       ],
       "transaction_count": 111,
-      "updated_at": "2026-12-09 23:57:45"
+      "updated_at": "2026-12-14 20:42:15"
     }
   }
 }
