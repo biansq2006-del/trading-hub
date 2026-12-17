@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 14:40:16",
+  "generated_at": "2026-12-17 14:40:16",
   "stock_count": 808,
   "regime": {
     "state": "混合",
@@ -8,67 +8,31 @@
     "secondary": "质量选股",
     "exposure": "35% - 50%",
     "note": "方向不集中，质量过滤和仓位约束比单一方向更重要。",
-    "breadth_1m": 0.4752475247524752,
-    "breadth_3m": 0.2995049504950495,
-    "median_1m": -0.00446948335509717,
-    "median_3m": -0.09647194391163921,
-    "median_vol": 0.3892923882180632
+    "breadth_1m": 0.4975247524752475,
+    "breadth_3m": 0.3056930693069307,
+    "median_1m": 0.0,
+    "median_3m": -0.09477384629168861,
+    "median_vol": 0.3836951151160043
   },
   "strategy_counts": {
-    "quality_v2": 55,
-    "main_wave_v2": 6,
-    "left_reversal_v2": 75,
-    "quality_main_wave_v2": 3,
-    "quality_left_v2": 2,
+    "quality_v2": 52,
+    "main_wave_v2": 2,
+    "left_reversal_v2": 51,
+    "quality_main_wave_v2": 0,
+    "quality_left_v2": 0,
     "hybrid_v2": 20,
-    "legacy_bottom": 35,
-    "legacy_xma": 163,
-    "legacy_main_wave": 7
+    "legacy_bottom": 21,
+    "legacy_xma": 137,
+    "legacy_main_wave": 8
   },
   "legacy_accounts": {
     "right": {
       "initial": 1000000.0,
-      "cash": 37.36751999979174,
-      "pnl": -420763.63,
-      "return": -0.4208,
-      "equity": 579236.37,
+      "cash": 2279.647519999795,
+      "pnl": -415168.35,
+      "return": -0.4152,
+      "equity": 584831.65,
       "holdings": [
-        {
-          "code": "002032",
-          "name": "苏泊尔",
-          "shares": 2800,
-          "buy_price": 53.85,
-          "buy_date": "2026-12-07",
-          "cost": 150819.2,
-          "defense": null
-        },
-        {
-          "code": "603233",
-          "name": "大参林",
-          "shares": 100,
-          "buy_price": 22.81,
-          "buy_date": "2026-12-07",
-          "cost": 2286.02,
-          "defense": null
-        },
-        {
-          "code": "603486",
-          "name": "科沃斯",
-          "shares": 3300,
-          "buy_price": 54.8,
-          "buy_date": "2026-12-08",
-          "cost": 180887.02,
-          "defense": null
-        },
-        {
-          "code": "600570",
-          "name": "恒生电子",
-          "shares": 100,
-          "buy_price": 23.49,
-          "buy_date": "2026-12-08",
-          "cost": 2354.02,
-          "defense": null
-        },
         {
           "code": "301606",
           "name": "绿联科技",
@@ -113,10 +77,92 @@
           "buy_date": "2026-12-14",
           "cost": 1429.01,
           "defense": null
+        },
+        {
+          "code": "002472",
+          "name": "双环传动",
+          "shares": 3600,
+          "buy_price": 45.25,
+          "buy_date": "2026-12-15",
+          "cost": 162942.35,
+          "defense": null
+        },
+        {
+          "code": "601100",
+          "name": "恒立液压",
+          "shares": 1700,
+          "buy_price": 112.89,
+          "buy_date": "2026-12-16",
+          "cost": 191962.9,
+          "defense": null
         }
       ],
-      "holding_count": 9,
+      "holding_count": 7,
       "transactions": [
+        {
+          "time": "2026-12-16 15:00:00",
+          "action": "BUY",
+          "code": "601100",
+          "name": "恒立液压",
+          "price": 112.89,
+          "shares": 1700,
+          "fees": 49.9,
+          "reason": "主升浪捕捉 (斜率:53.3°)"
+        },
+        {
+          "time": "2026-12-16 15:00:00",
+          "action": "SELL",
+          "code": "600570",
+          "name": "恒生电子",
+          "price": 22.76,
+          "shares": 100,
+          "fees": 6.16,
+          "pnl": -84.17999999999984,
+          "reason": "持仓超时 (8天)"
+        },
+        {
+          "time": "2026-12-16 15:00:00",
+          "action": "SELL",
+          "code": "603486",
+          "name": "科沃斯",
+          "price": 57.76,
+          "shares": 3300,
+          "fees": 144.86,
+          "pnl": 9576.120000000024,
+          "reason": "持仓超时 (8天)"
+        },
+        {
+          "time": "2026-12-15 15:00:00",
+          "action": "BUY",
+          "code": "002472",
+          "name": "双环传动",
+          "price": 45.25,
+          "shares": 3600,
+          "fees": 42.35,
+          "reason": "主升浪捕捉 (斜率:39.9°)"
+        },
+        {
+          "time": "2026-12-15 15:00:00",
+          "action": "SELL",
+          "code": "603233",
+          "name": "大参林",
+          "price": 23.96,
+          "shares": 100,
+          "fees": 6.22,
+          "pnl": 103.76000000000022,
+          "reason": "持仓超时 (8天)"
+        },
+        {
+          "time": "2026-12-15 15:00:00",
+          "action": "SELL",
+          "code": "002032",
+          "name": "苏泊尔",
+          "price": 57.91,
+          "shares": 2800,
+          "fees": 123.23,
+          "pnl": 11205.569999999978,
+          "reason": "持仓超时 (8天)"
+        },
         {
           "time": "2026-12-14 15:00:00",
           "action": "BUY",
@@ -177,79 +223,17 @@
           "shares": 2400,
           "fees": 42.89,
           "reason": "主升浪捕捉 (斜率:47.1°)"
-        },
-        {
-          "time": "2026-12-11 15:00:00",
-          "action": "SELL",
-          "code": "688169",
-          "name": "石头科技",
-          "price": 171.2,
-          "shares": 1000,
-          "fees": 130.11,
-          "pnl": 21741.070000000007,
-          "reason": "硬止盈 (+14.7%)"
-        },
-        {
-          "time": "2026-12-08 15:00:00",
-          "action": "BUY",
-          "code": "600570",
-          "name": "恒生电子",
-          "price": 23.49,
-          "shares": 100,
-          "fees": 5.02,
-          "reason": "主升浪捕捉 (斜率:29.0°)"
-        },
-        {
-          "time": "2026-12-08 15:00:00",
-          "action": "BUY",
-          "code": "603486",
-          "name": "科沃斯",
-          "price": 54.8,
-          "shares": 3300,
-          "fees": 47.02,
-          "reason": "主升浪捕捉 (斜率:33.7°)"
-        },
-        {
-          "time": "2026-12-08 15:00:00",
-          "action": "SELL",
-          "code": "600809",
-          "name": "山西汾酒",
-          "price": 152.34,
-          "shares": 1200,
-          "fees": 138.93,
-          "pnl": -9176.799999999988,
-          "reason": "硬止损 (-4.7%)"
-        },
-        {
-          "time": "2026-12-07 15:00:00",
-          "action": "BUY",
-          "code": "603233",
-          "name": "大参林",
-          "price": 22.81,
-          "shares": 100,
-          "fees": 5.02,
-          "reason": "主升浪捕捉 (斜率:28.6°)"
-        },
-        {
-          "time": "2026-12-07 15:00:00",
-          "action": "BUY",
-          "code": "002032",
-          "name": "苏泊尔",
-          "price": 53.85,
-          "shares": 2800,
-          "fees": 39.2,
-          "reason": "主升浪捕捉 (斜率:44.0°)"
         }
       ],
-      "transaction_count": 505,
-      "updated_at": "2026-12-14 20:42:15"
+      "transaction_count": 511,
+      "updated_at": "2026-12-16 23:36:16"
     },
     "left": {
       "initial": 1000000.0,
       "cash": 175.28563000028888,
-      "pnl": -141602.71,
-      "return": -0.1416,
-      "equity": 858397.29,
+      "pnl": -143427.71,
+      "return": -0.1434,
+      "equity": 856572.29,
       "holdings": [
         {
           "code": "688180",
@@ -588,7 +572,7 @@
         }
       ],
       "transaction_count": 111,
-      "updated_at": "2026-12-14 20:42:15"
+      "updated_at": "2026-12-16 23:36:16"
     }
   }
 }
