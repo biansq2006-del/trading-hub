@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 14:40:16",
+  "generated_at": "2026-12-21 14:40:16",
   "stock_count": 808,
   "regime": {
     "state": "混合",
@@ -8,30 +8,30 @@
     "secondary": "质量选股",
     "exposure": "35% - 50%",
     "note": "方向不集中，质量过滤和仓位约束比单一方向更重要。",
-    "breadth_1m": 0.4975247524752475,
-    "breadth_3m": 0.3056930693069307,
+    "breadth_1m": 0.49257425742574257,
+    "breadth_3m": 0.3193069306930693,
     "median_1m": 0.0,
-    "median_3m": -0.09477384629168861,
-    "median_vol": 0.3836951151160043
+    "median_3m": -0.07886262572515473,
+    "median_vol": 0.3795661104573655
   },
   "strategy_counts": {
-    "quality_v2": 52,
-    "main_wave_v2": 2,
-    "left_reversal_v2": 51,
+    "quality_v2": 50,
+    "main_wave_v2": 1,
+    "left_reversal_v2": 32,
     "quality_main_wave_v2": 0,
-    "quality_left_v2": 0,
+    "quality_left_v2": 2,
     "hybrid_v2": 20,
-    "legacy_bottom": 21,
-    "legacy_xma": 137,
-    "legacy_main_wave": 8
+    "legacy_bottom": 25,
+    "legacy_xma": 130,
+    "legacy_main_wave": 4
   },
   "legacy_accounts": {
     "right": {
       "initial": 1000000.0,
-      "cash": 2279.647519999795,
-      "pnl": -415168.35,
-      "return": -0.4152,
-      "equity": 584831.65,
+      "cash": 3661.937519999795,
+      "pnl": -416518.06,
+      "return": -0.4165,
+      "equity": 583481.94,
       "holdings": [
         {
           "code": "301606",
@@ -70,15 +70,6 @@
           "defense": null
         },
         {
-          "code": "600398",
-          "name": "海澜之家",
-          "shares": 200,
-          "buy_price": 7.12,
-          "buy_date": "2026-12-14",
-          "cost": 1429.01,
-          "defense": null
-        },
-        {
           "code": "002472",
           "name": "双环传动",
           "shares": 3600,
@@ -97,8 +88,19 @@
           "defense": null
         }
       ],
-      "holding_count": 7,
+      "holding_count": 6,
       "transactions": [
+        {
+          "time": "2026-12-17 15:00:00",
+          "action": "SELL",
+          "code": "600398",
+          "name": "海澜之家",
+          "price": 6.94,
+          "shares": 200,
+          "fees": 5.71,
+          "pnl": -46.72000000000003,
+          "reason": "技术形态恶化 (S点)"
+        },
         {
           "time": "2026-12-16 15:00:00",
           "action": "BUY",
@@ -213,27 +215,17 @@
           "shares": 400,
           "fees": 5.06,
           "reason": "主升浪捕捉 (斜率:39.6°)"
-        },
-        {
-          "time": "2026-12-11 15:00:00",
-          "action": "BUY",
-          "code": "301606",
-          "name": "绿联科技",
-          "price": 68.74,
-          "shares": 2400,
-          "fees": 42.89,
-          "reason": "主升浪捕捉 (斜率:47.1°)"
         }
       ],
-      "transaction_count": 511,
-      "updated_at": "2026-12-16 23:36:16"
+      "transaction_count": 512,
+      "updated_at": "2026-12-18 00:05:26"
     },
     "left": {
       "initial": 1000000.0,
       "cash": 175.28563000028888,
-      "pnl": -143427.71,
-      "return": -0.1434,
-      "equity": 856572.29,
+      "pnl": -140063.71,
+      "return": -0.1401,
+      "equity": 859936.29,
       "holdings": [
         {
           "code": "688180",
@@ -572,7 +564,7 @@
         }
       ],
       "transaction_count": 111,
-      "updated_at": "2026-12-16 23:36:16"
+      "updated_at": "2026-12-18 00:05:26"
     }
   }
 }
