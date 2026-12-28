@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 14:40:20",
+  "generated_at": "2026-12-28 14:48:59",
   "stock_count": 808,
   "regime": {
     "state": "混合",
@@ -8,76 +8,31 @@
     "secondary": "质量选股",
     "exposure": "35% - 50%",
     "note": "方向不集中，质量过滤和仓位约束比单一方向更重要。",
-    "breadth_1m": 0.676980198019802,
-    "breadth_3m": 0.34405940594059403,
-    "median_1m": 0.03544515334385079,
-    "median_3m": -0.05963686028761955,
-    "median_vol": 0.3722055856563944
+    "breadth_1m": 0.7277227722772277,
+    "breadth_3m": 0.30445544554455445,
+    "median_1m": 0.035623640319071725,
+    "median_3m": -0.10198316716811201,
+    "median_vol": 0.3464120270756339
   },
   "strategy_counts": {
-    "quality_v2": 47,
-    "main_wave_v2": 4,
-    "left_reversal_v2": 50,
-    "quality_main_wave_v2": 0,
+    "quality_v2": 57,
+    "main_wave_v2": 5,
+    "left_reversal_v2": 17,
+    "quality_main_wave_v2": 1,
     "quality_left_v2": 0,
     "hybrid_v2": 20,
-    "legacy_bottom": 40,
-    "legacy_xma": 90,
-    "legacy_main_wave": 11
+    "legacy_bottom": 91,
+    "legacy_xma": 273,
+    "legacy_main_wave": 7
   },
   "legacy_accounts": {
     "right": {
       "initial": 1000000.0,
-      "cash": 123.93751999980168,
-      "pnl": -411573.06,
-      "return": -0.41159999999999997,
-      "equity": 588426.94,
+      "cash": 97.86751999982243,
+      "pnl": -440737.13,
+      "return": -0.4407,
+      "equity": 559262.87,
       "holdings": [
-        {
-          "code": "688172",
-          "name": "燕东微",
-          "shares": 800,
-          "buy_price": 49.22,
-          "buy_date": "2026-12-14",
-          "cost": 39386.24,
-          "defense": null
-        },
-        {
-          "code": "001221",
-          "name": "悍高集团",
-          "shares": 100,
-          "buy_price": 44.19,
-          "buy_date": "2026-12-14",
-          "cost": 4424.04,
-          "defense": null
-        },
-        {
-          "code": "002472",
-          "name": "双环传动",
-          "shares": 3600,
-          "buy_price": 45.25,
-          "buy_date": "2026-12-15",
-          "cost": 162942.35,
-          "defense": null
-        },
-        {
-          "code": "601100",
-          "name": "恒立液压",
-          "shares": 1700,
-          "buy_price": 112.89,
-          "buy_date": "2026-12-16",
-          "cost": 191962.9,
-          "defense": null
-        },
-        {
-          "code": "600171",
-          "name": "上海贝岭",
-          "shares": 100,
-          "buy_price": 25.01,
-          "buy_date": "2026-12-18",
-          "cost": 2506.03,
-          "defense": null
-        },
         {
           "code": "600583",
           "name": "海油工程",
@@ -88,15 +43,6 @@
           "defense": null
         },
         {
-          "code": "688561",
-          "name": "奇安信",
-          "shares": 5000,
-          "buy_price": 32.85,
-          "buy_date": "2026-12-21",
-          "cost": 164292.71,
-          "defense": null
-        },
-        {
           "code": "300100",
           "name": "双林股份",
           "shares": 100,
@@ -104,146 +50,191 @@
           "buy_date": "2026-12-21",
           "cost": 2633.03,
           "defense": null
+        },
+        {
+          "code": "300017",
+          "name": "网宿科技",
+          "shares": 10300,
+          "buy_price": 19.37,
+          "buy_date": "2026-12-22",
+          "cost": 199562.87,
+          "defense": null
+        },
+        {
+          "code": "603338",
+          "name": "浙江鼎力",
+          "shares": 100,
+          "buy_price": 66.04,
+          "buy_date": "2026-12-22",
+          "cost": 6609.07,
+          "defense": null
+        },
+        {
+          "code": "002583",
+          "name": "海能达",
+          "shares": 14800,
+          "buy_price": 11.48,
+          "buy_date": "2026-12-23",
+          "cost": 169948.18,
+          "defense": null
+        },
+        {
+          "code": "603119",
+          "name": "浙江荣泰",
+          "shares": 2700,
+          "buy_price": 73.25,
+          "buy_date": "2026-12-24",
+          "cost": 197826.42,
+          "defense": null
+        },
+        {
+          "code": "603298",
+          "name": "杭叉集团",
+          "shares": 200,
+          "buy_price": 28.92,
+          "buy_date": "2026-12-24",
+          "cost": 5789.06,
+          "defense": null
         }
       ],
-      "holding_count": 8,
+      "holding_count": 7,
       "transactions": [
         {
-          "time": "2026-12-21 15:00:00",
+          "time": "2026-12-24 15:00:00",
           "action": "BUY",
-          "code": "300100",
-          "name": "双林股份",
-          "price": 26.28,
-          "shares": 100,
-          "fees": 5.03,
-          "reason": "主升浪捕捉 (斜率:62.6°)"
+          "code": "603298",
+          "name": "杭叉集团",
+          "price": 28.92,
+          "shares": 200,
+          "fees": 5.06,
+          "reason": "主升浪捕捉 (斜率:56.3°)"
         },
         {
-          "time": "2026-12-21 15:00:00",
+          "time": "2026-12-24 15:00:00",
           "action": "BUY",
-          "code": "688561",
-          "name": "奇安信",
-          "price": 32.85,
-          "shares": 5000,
-          "fees": 42.71,
-          "reason": "主升浪捕捉 (斜率:62.9°)"
+          "code": "603119",
+          "name": "浙江荣泰",
+          "price": 73.25,
+          "shares": 2700,
+          "fees": 51.42,
+          "reason": "主升浪捕捉 (斜率:64.7°)"
         },
         {
-          "time": "2026-12-21 15:00:00",
+          "time": "2026-12-24 15:00:00",
           "action": "SELL",
-          "code": "002984",
-          "name": "森麒麟",
-          "price": 15.22,
-          "shares": 400,
-          "fees": 8.1,
-          "pnl": 374.83999999999924,
-          "reason": "持仓超时 (10天)"
+          "code": "601100",
+          "name": "恒立液压",
+          "price": 119.51,
+          "shares": 1700,
+          "fees": 154.41,
+          "pnl": 11049.690000000002,
+          "reason": "持仓超时 (8天)"
         },
         {
-          "time": "2026-12-21 15:00:00",
+          "time": "2026-12-23 15:00:00",
+          "action": "BUY",
+          "code": "002583",
+          "name": "海能达",
+          "price": 11.48,
+          "shares": 14800,
+          "fees": 44.18,
+          "reason": "主升浪捕捉 (斜率:67.9°)"
+        },
+        {
+          "time": "2026-12-23 15:00:00",
           "action": "SELL",
-          "code": "301606",
-          "name": "绿联科技",
-          "price": 66.95,
-          "shares": 2400,
-          "fees": 122.12,
-          "pnl": -4461.010000000009,
-          "reason": "持仓超时 (10天)"
+          "code": "003021",
+          "name": "兆威机电",
+          "price": 109.72,
+          "shares": 1500,
+          "fees": 125.08,
+          "pnl": -8239.970000000001,
+          "reason": "硬止损 (-4.7%)"
         },
         {
-          "time": "2026-12-18 15:00:00",
-          "action": "BUY",
-          "code": "600583",
-          "name": "海油工程",
-          "price": 7.39,
-          "shares": 100,
-          "fees": 5.01,
-          "reason": "主升浪捕捉 (斜率:41.0°)"
-        },
-        {
-          "time": "2026-12-18 15:00:00",
-          "action": "BUY",
+          "time": "2026-12-23 15:00:00",
+          "action": "SELL",
           "code": "600171",
           "name": "上海贝岭",
-          "price": 25.01,
+          "price": 24.06,
           "shares": 100,
-          "fees": 5.03,
-          "reason": "主升浪捕捉 (斜率:57.9°)"
-        },
-        {
-          "time": "2026-12-17 15:00:00",
-          "action": "SELL",
-          "code": "600398",
-          "name": "海澜之家",
-          "price": 6.94,
-          "shares": 200,
-          "fees": 5.71,
-          "pnl": -46.72000000000003,
+          "fees": 6.23,
+          "pnl": -106.26000000000022,
           "reason": "技术形态恶化 (S点)"
         },
         {
-          "time": "2026-12-16 15:00:00",
+          "time": "2026-12-22 15:00:00",
           "action": "BUY",
-          "code": "601100",
-          "name": "恒立液压",
-          "price": 112.89,
-          "shares": 1700,
-          "fees": 49.9,
-          "reason": "主升浪捕捉 (斜率:53.3°)"
-        },
-        {
-          "time": "2026-12-16 15:00:00",
-          "action": "SELL",
-          "code": "600570",
-          "name": "恒生电子",
-          "price": 22.76,
+          "code": "603338",
+          "name": "浙江鼎力",
+          "price": 66.04,
           "shares": 100,
-          "fees": 6.16,
-          "pnl": -84.17999999999984,
-          "reason": "持仓超时 (8天)"
+          "fees": 5.07,
+          "reason": "主升浪捕捉 (斜率:32.7°)"
         },
         {
-          "time": "2026-12-16 15:00:00",
-          "action": "SELL",
-          "code": "603486",
-          "name": "科沃斯",
-          "price": 57.76,
-          "shares": 3300,
-          "fees": 144.86,
-          "pnl": 9576.120000000024,
-          "reason": "持仓超时 (8天)"
-        },
-        {
-          "time": "2026-12-15 15:00:00",
+          "time": "2026-12-22 15:00:00",
           "action": "BUY",
+          "code": "003021",
+          "name": "兆威机电",
+          "price": 115.1,
+          "shares": 1500,
+          "fees": 44.89,
+          "reason": "主升浪捕捉 (斜率:55.1°)"
+        },
+        {
+          "time": "2026-12-22 15:00:00",
+          "action": "BUY",
+          "code": "300017",
+          "name": "网宿科技",
+          "price": 19.37,
+          "shares": 10300,
+          "fees": 51.87,
+          "reason": "主升浪捕捉 (斜率:58.0°)"
+        },
+        {
+          "time": "2026-12-22 15:00:00",
+          "action": "SELL",
+          "code": "688561",
+          "name": "奇安信",
+          "price": 30.42,
+          "shares": 5000,
+          "fees": 115.6,
+          "pnl": -12308.309999999998,
+          "reason": "硬止损 (-7.4%)"
+        },
+        {
+          "time": "2026-12-22 15:00:00",
+          "action": "SELL",
           "code": "002472",
           "name": "双环传动",
-          "price": 45.25,
+          "price": 52.5,
           "shares": 3600,
-          "fees": 42.35,
-          "reason": "主升浪捕捉 (斜率:39.9°)"
+          "fees": 143.64,
+          "pnl": 25914.00999999998,
+          "reason": "硬止盈 (+16.0%)"
         },
         {
-          "time": "2026-12-15 15:00:00",
+          "time": "2026-12-22 15:00:00",
           "action": "SELL",
-          "code": "603233",
-          "name": "大参林",
-          "price": 23.96,
+          "code": "001221",
+          "name": "悍高集团",
+          "price": 43.72,
           "shares": 100,
-          "fees": 6.22,
-          "pnl": 103.76000000000022,
+          "fees": 7.23,
+          "pnl": -59.26999999999953,
           "reason": "持仓超时 (8天)"
         }
       ],
-      "transaction_count": 518,
-      "updated_at": "2026-12-21 17:37:36"
+      "transaction_count": 531,
+      "updated_at": "2026-12-25 20:49:10"
     },
     "left": {
       "initial": 1000000.0,
-      "cash": 3.285630000288876,
-      "pnl": -141192.71,
-      "return": -0.1412,
-      "equity": 858807.29,
+      "cash": 142.16563000028884,
+      "pnl": -156851.83,
+      "return": -0.15689999999999998,
+      "equity": 843148.17,
       "holdings": [
         {
           "code": "688180",
@@ -451,19 +442,42 @@
           "buy_date": "2026-11-27",
           "cost": 233.0,
           "defense": 2.15
-        },
-        {
-          "code": "000898",
-          "name": "鞍钢股份",
-          "shares": 100,
-          "buy_price": 1.67,
-          "buy_date": "2026-12-21",
-          "cost": 172.0,
-          "defense": 1.65
         }
       ],
-      "holding_count": 24,
+      "holding_count": 23,
       "transactions": [
+        {
+          "time": "2026-12-25 15:00:00",
+          "action": "SELL",
+          "code": "600606",
+          "name": "绿地控股",
+          "price": 0.82,
+          "shares": 100,
+          "fees": 5.04,
+          "pnl": -19.040000000000006,
+          "reason": "破位止损 (跌破抄底价 ¥0.86)"
+        },
+        {
+          "time": "2026-12-22 15:00:00",
+          "action": "BUY",
+          "code": "600606",
+          "name": "绿地控股",
+          "price": 0.91,
+          "shares": 100,
+          "fees": 5.0,
+          "reason": "B_伏击 (乖离率:-16.9%)"
+        },
+        {
+          "time": "2026-12-22 15:00:00",
+          "action": "SELL",
+          "code": "000898",
+          "name": "鞍钢股份",
+          "price": 1.63,
+          "shares": 100,
+          "fees": 5.08,
+          "pnl": -14.080000000000013,
+          "reason": "破位止损 (跌破抄底价 ¥1.65)"
+        },
         {
           "time": "2026-12-21 15:00:00",
           "action": "BUY",
@@ -557,41 +571,10 @@
           "fees": 5.22,
           "pnl": -28.220000000000027,
           "reason": "破位止损 (跌破抄底价 ¥4.35)"
-        },
-        {
-          "time": "2026-11-03 15:00:00",
-          "action": "BUY",
-          "code": "600516",
-          "name": "方大炭素",
-          "price": 4.46,
-          "shares": 100,
-          "fees": 5.0,
-          "reason": "B_伏击 (乖离率:-11.2%)"
-        },
-        {
-          "time": "2026-11-03 15:00:00",
-          "action": "BUY",
-          "code": "601118",
-          "name": "海南橡胶",
-          "price": 5.2,
-          "shares": 100,
-          "fees": 5.01,
-          "reason": "B_伏击 (乖离率:-15.9%)"
-        },
-        {
-          "time": "2026-11-03 15:00:00",
-          "action": "SELL",
-          "code": "000039",
-          "name": "中集集团",
-          "price": 9.4,
-          "shares": 100,
-          "fees": 5.48,
-          "pnl": -142.49072,
-          "reason": "S_落袋 (触碰上轨阻力区)"
         }
       ],
-      "transaction_count": 112,
-      "updated_at": "2026-12-21 17:37:36"
+      "transaction_count": 115,
+      "updated_at": "2026-12-25 20:49:10"
     }
   }
 }
