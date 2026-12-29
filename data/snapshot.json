@@ -1,47 +1,38 @@
 {
-  "generated_at": "2026-12-28 14:48:59",
+  "generated_at": "2026-12-29 14:40:19",
   "stock_count": 808,
   "regime": {
-    "state": "混合",
-    "code": "mixed",
-    "primary": "混合策略",
-    "secondary": "质量选股",
-    "exposure": "35% - 50%",
-    "note": "方向不集中，质量过滤和仓位约束比单一方向更重要。",
-    "breadth_1m": 0.7277227722772277,
-    "breadth_3m": 0.30445544554455445,
-    "median_1m": 0.035623640319071725,
-    "median_3m": -0.10198316716811201,
-    "median_vol": 0.3464120270756339
+    "state": "混合偏防守",
+    "code": "mixed-defensive",
+    "primary": "质量选股",
+    "secondary": "质量左侧观察",
+    "exposure": "20% - 35%",
+    "note": "中期扩散偏弱，左侧只观察止跌，右侧等待市场宽度改善。",
+    "breadth_1m": 0.44925742574257427,
+    "breadth_3m": 0.3056930693069307,
+    "median_1m": -0.009808367516610739,
+    "median_3m": -0.10474357807699586,
+    "median_vol": 0.3055749414283261
   },
   "strategy_counts": {
     "quality_v2": 57,
-    "main_wave_v2": 5,
-    "left_reversal_v2": 17,
-    "quality_main_wave_v2": 1,
-    "quality_left_v2": 0,
+    "main_wave_v2": 1,
+    "left_reversal_v2": 98,
+    "quality_main_wave_v2": 0,
+    "quality_left_v2": 2,
     "hybrid_v2": 20,
-    "legacy_bottom": 91,
-    "legacy_xma": 273,
-    "legacy_main_wave": 7
+    "legacy_bottom": 127,
+    "legacy_xma": 271,
+    "legacy_main_wave": 2
   },
   "legacy_accounts": {
     "right": {
       "initial": 1000000.0,
-      "cash": 97.86751999982243,
-      "pnl": -440737.13,
-      "return": -0.4407,
-      "equity": 559262.87,
+      "cash": 440.8275199997879,
+      "pnl": -464248.17,
+      "return": -0.4642,
+      "equity": 535751.8300000001,
       "holdings": [
-        {
-          "code": "600583",
-          "name": "海油工程",
-          "shares": 100,
-          "buy_price": 7.39,
-          "buy_date": "2026-12-18",
-          "cost": 744.01,
-          "defense": null
-        },
         {
           "code": "300100",
           "name": "双林股份",
@@ -79,15 +70,6 @@
           "defense": null
         },
         {
-          "code": "603119",
-          "name": "浙江荣泰",
-          "shares": 2700,
-          "buy_price": 73.25,
-          "buy_date": "2026-12-24",
-          "cost": 197826.42,
-          "defense": null
-        },
-        {
           "code": "603298",
           "name": "杭叉集团",
           "shares": 200,
@@ -95,10 +77,51 @@
           "buy_date": "2026-12-24",
           "cost": 5789.06,
           "defense": null
+        },
+        {
+          "code": "000088",
+          "name": "盐田港",
+          "shares": 34400,
+          "buy_price": 5.41,
+          "buy_date": "2026-12-28",
+          "cost": 186152.39,
+          "defense": null
         }
       ],
-      "holding_count": 7,
+      "holding_count": 6,
       "transactions": [
+        {
+          "time": "2026-12-28 15:00:00",
+          "action": "BUY",
+          "code": "000088",
+          "name": "盐田港",
+          "price": 5.41,
+          "shares": 34400,
+          "fees": 48.39,
+          "reason": "主升浪捕捉 (斜率:44.7°)"
+        },
+        {
+          "time": "2026-12-28 15:00:00",
+          "action": "SELL",
+          "code": "603119",
+          "name": "浙江荣泰",
+          "price": 68.84,
+          "shares": 2700,
+          "fees": 141.26,
+          "pnl": -12099.680000000022,
+          "reason": "硬止损 (-6.0%)"
+        },
+        {
+          "time": "2026-12-28 15:00:00",
+          "action": "SELL",
+          "code": "600583",
+          "name": "海油工程",
+          "price": 7.74,
+          "shares": 100,
+          "fees": 5.39,
+          "pnl": 24.600000000000023,
+          "reason": "持仓超时 (10天)"
+        },
         {
           "time": "2026-12-24 15:00:00",
           "action": "BUY",
@@ -191,50 +214,17 @@
           "shares": 10300,
           "fees": 51.87,
           "reason": "主升浪捕捉 (斜率:58.0°)"
-        },
-        {
-          "time": "2026-12-22 15:00:00",
-          "action": "SELL",
-          "code": "688561",
-          "name": "奇安信",
-          "price": 30.42,
-          "shares": 5000,
-          "fees": 115.6,
-          "pnl": -12308.309999999998,
-          "reason": "硬止损 (-7.4%)"
-        },
-        {
-          "time": "2026-12-22 15:00:00",
-          "action": "SELL",
-          "code": "002472",
-          "name": "双环传动",
-          "price": 52.5,
-          "shares": 3600,
-          "fees": 143.64,
-          "pnl": 25914.00999999998,
-          "reason": "硬止盈 (+16.0%)"
-        },
-        {
-          "time": "2026-12-22 15:00:00",
-          "action": "SELL",
-          "code": "001221",
-          "name": "悍高集团",
-          "price": 43.72,
-          "shares": 100,
-          "fees": 7.23,
-          "pnl": -59.26999999999953,
-          "reason": "持仓超时 (8天)"
         }
       ],
-      "transaction_count": 531,
-      "updated_at": "2026-12-25 20:49:10"
+      "transaction_count": 534,
+      "updated_at": "2026-12-28 19:57:43"
     },
     "left": {
       "initial": 1000000.0,
-      "cash": 142.16563000028884,
-      "pnl": -156851.83,
-      "return": -0.15689999999999998,
-      "equity": 843148.17,
+      "cash": 31.165630000288843,
+      "pnl": -149932.83,
+      "return": -0.1499,
+      "equity": 850067.17,
       "holdings": [
         {
           "code": "688180",
@@ -442,10 +432,29 @@
           "buy_date": "2026-11-27",
           "cost": 233.0,
           "defense": 2.15
+        },
+        {
+          "code": "600157",
+          "name": "永泰能源",
+          "shares": 100,
+          "buy_price": 1.06,
+          "buy_date": "2026-12-28",
+          "cost": 111.0,
+          "defense": 1.03
         }
       ],
-      "holding_count": 23,
+      "holding_count": 24,
       "transactions": [
+        {
+          "time": "2026-12-28 15:00:00",
+          "action": "BUY",
+          "code": "600157",
+          "name": "永泰能源",
+          "price": 1.06,
+          "shares": 100,
+          "fees": 5.0,
+          "reason": "B_伏击 (乖离率:-15.4%)"
+        },
         {
           "time": "2026-12-25 15:00:00",
           "action": "SELL",
@@ -560,21 +569,10 @@
           "shares": 100,
           "fees": 5.0,
           "reason": "B_伏击 (乖离率:-6.1%)"
-        },
-        {
-          "time": "2026-11-12 15:00:00",
-          "action": "SELL",
-          "code": "600516",
-          "name": "方大炭素",
-          "price": 4.28,
-          "shares": 100,
-          "fees": 5.22,
-          "pnl": -28.220000000000027,
-          "reason": "破位止损 (跌破抄底价 ¥4.35)"
         }
       ],
-      "transaction_count": 115,
-      "updated_at": "2026-12-25 20:49:10"
+      "transaction_count": 116,
+      "updated_at": "2026-12-28 19:57:43"
     }
   }
 }
